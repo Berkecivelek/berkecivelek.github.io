@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://berkecenkcivelek.com/sitemap.xml
+Sitemap: https://berkecivelek.github.io/sitemap.xml
