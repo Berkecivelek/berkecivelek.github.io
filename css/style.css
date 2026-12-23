@@ -244,3 +244,4 @@ html.w::before{pointer-events:none;animation:shrink .9s .1s cubic-bezier(.6,0,.2
 .sheet{padding:4.6cqw 8.5cqw;font-size:2.36cqw;line-height:1.42}.ln.hd{margin-top:2cqw}
 html:not(.fx) .wavepic,html:not(.fx) .wavepic img{-webkit-mask:none;mask:none}
 html:not(.fx) .wavepic img{border-radius:50%/18%}
+@media(max-width:900px){.face,.fx .face{left:0;right:0;margin-inline:auto;width:auto;max-width:100%}}
